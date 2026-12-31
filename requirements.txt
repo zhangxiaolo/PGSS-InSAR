@@ -1,0 +1,7 @@
+# Dependencies for test_phase_real.py
+torch
+numpy
+scipy
+PyYAML
+tqdm
+matplotlib

@@ -1,0 +1,11 @@
+# Inference configuration for test_phase_real.py.
+# TorchScript files: model_pth/last.pt and model_pth/phase_quality_perception.pt (CPU).
+
+output:
+  root: ./model_pth
+
+device: cpu
+
+data_real:
+  data_dir: ./data/Airborne-L-band.mat
+  output_dir: ./results
